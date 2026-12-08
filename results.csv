@@ -1,0 +1,5 @@
+host,status,error,tls_version,cipher,cipher_risk,cert_key,cert_key_risk,signature_algorithm,expires,days_left,quantum_risk_score,overall
+google.com,ok,,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW,ECC-secp256r1,HIGH,ecdsa-with-SHA256,2027-01-26,48,85,HIGH
+cloudflare.com,ok,,TLSv1.3,TLS_AES_256_GCM_SHA384,LOW,ECC-secp256r1,HIGH,ecdsa-with-SHA256,2027-02-01,55,85,HIGH
+pccoepune.org,error,SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032),,,,,,,,,,
+facebook.com,ok,,TLSv1.3,TLS_CHACHA20_POLY1305_SHA256,LOW,ECC-secp256r1,HIGH,sha256WithRSAEncryption,2026-12-16,8,85,HIGH
